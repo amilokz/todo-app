@@ -1,0 +1,159 @@
+/* General App Styling */
+body {
+margin: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg, #74ebd5, #acb6e5);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+padding-top: 50px;
+}
+
+.app {
+background-color: #ffffffcc;
+padding: 30px 40px;
+border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+width: 400px;
+max-width: 90%;
+}
+
+h1 {
+text-align: center;
+color: #333;
+margin-bottom: 20px;
+font-size: 2rem;
+}
+
+/* Input Section */
+.input-section {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+
+.input-section input {
+flex: 1;
+padding: 10px 15px;
+border-radius: 8px;
+border: 1px solid #ccc;
+outline: none;
+font-size: 1rem;
+}
+
+.input-section input:focus {
+border-color: #74ebd5;
+box-shadow: 0 0 5px #74ebd5;
+}
+
+.input-section button {
+padding: 10px 20px;
+border: none;
+background: #74ebd5;
+color: #fff;
+font-weight: bold;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.input-section button:hover {
+background: #5ac4c1;
+}
+
+/* Filter Buttons */
+.filter {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-bottom: 20px;
+}
+
+.filter button {
+padding: 5px 12px;
+border: 1px solid #74ebd5;
+border-radius: 6px;
+background: white;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.filter button.active,
+.filter button:hover {
+background: #74ebd5;
+color: white;
+font-weight: bold;
+}
+
+/* Task List */
+.task-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.task-list li {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 12px;
+margin-bottom: 10px;
+background: #f0f0f0;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+.task-list li.completed span {
+text-decoration: line-through;
+color: #888;
+}
+
+.task-list li span {
+cursor: pointer;
+flex: 1;
+}
+
+/* Actions Buttons */
+.actions button {
+margin-left: 8px;
+border: none;
+border-radius: 6px;
+padding: 5px 10px;
+cursor: pointer;
+font-size: 0.9rem;
+transition: 0.3s;
+}
+
+.actions button:hover {
+opacity: 0.8;
+}
+
+.actions button:first-child {
+background-color: #f8c471;
+color: white;
+}
+
+.actions button:last-child {
+background-color: #e74c3c;
+color: white;
+}
+
+/* No Tasks */
+.no-tasks {
+text-align: center;
+color: #666;
+font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+.app {
+width: 95%;
+padding: 20px;
+}
+
+h1 {
+font-size: 1.6rem;
+}
+}
